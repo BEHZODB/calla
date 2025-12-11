@@ -1,0 +1,27 @@
+name: challenge_club
+description: Challenge Club - social challenge app (MVP scaffold)
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.17.0
+  cloud_firestore: ^4.8.0
+  firebase_auth: ^4.6.0
+  firebase_storage: ^11.0.0
+  firebase_messaging: ^14.6.0
+  provider: ^6.0.5
+  image_picker: ^0.8.7+5
+  shared_preferences: ^2.1.1
+  uuid: ^3.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
